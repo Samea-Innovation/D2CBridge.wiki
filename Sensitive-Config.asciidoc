@@ -16,4 +16,6 @@
 - *`JDBC_USERNAME`: postgres database username
 - *`JDBC_PASSWORD`: postgres database password
 
+- `BASIC_PARTNER_URL`: url for a basic partner service
+
 - `TRAXMATE_TOKEN`: 
