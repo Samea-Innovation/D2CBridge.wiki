@@ -1,3 +1,5 @@
+**Mendatory*
+
 # Spring Config
 
 - *`KEY_STORE_PASSWORD`: the password of ssl certificate (can be empty)
