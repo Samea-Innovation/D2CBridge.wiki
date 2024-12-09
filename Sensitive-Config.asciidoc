@@ -1,18 +1,16 @@
-# Sensitive Config
-
-## Spring Config
+# Spring Config
 
 - `KEY_STORE_PASSWORD`*: the password of ssl certificate (can be empty)
 - `LOG_PROFILE`: `prod`/`default`
 
-## 
+# Positioning Services
 
 - `NSW_USERNAME`*: your NextNav username, register at https://gpsui.nextnav.io/register
 - `NSW_PASSWORD`*: your NextNav password
 
-- `COMBAIN_TOKEN`: api token for combain (cellular, wi-fi and bluetooth localisation)
+- `COMBAIN_TOKEN`: api token for combain (cellular, wi-fi and bluetooth positioning)
 
-##
+# Saving & Map-View Services
 
 - `JDBC_HOST`: postgres database hostname
 - `JDBC_USERNAME`*: postgres database username
