@@ -1,19 +1,19 @@
 # Spring Config
 
-- _`KEY_STORE_PASSWORD`_: the password of ssl certificate (can be empty)
+- *`KEY_STORE_PASSWORD`: the password of ssl certificate (can be empty)
 - `LOG_PROFILE`: `prod`/`default`
 
 # Positioning Services
 
-- _`NSW_USERNAME`_: your NextNav username, register at https://gpsui.nextnav.io/register
-- _`NSW_PASSWORD`_: your NextNav password
+- *`NSW_USERNAME`: your NextNav username, register at https://gpsui.nextnav.io/register
+- *`NSW_PASSWORD`: your NextNav password
 
 - `COMBAIN_TOKEN`: api token for combain (cellular, wi-fi and bluetooth positioning)
 
 # Saving & Map-View Services
 
 - `JDBC_HOST`: postgres database hostname
-- _`JDBC_USERNAME`_: postgres database username
-- _`JDBC_PASSWORD`_: postgres database password
+- *`JDBC_USERNAME`: postgres database username
+- *`JDBC_PASSWORD`: postgres database password
 
 - `TRAXMATE_TOKEN`: 
